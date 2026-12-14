@@ -6,6 +6,14 @@ Batteries will be charged by using a separate charger.
 Key feature - proper auto-stopwatch. And predictable stopwatch which is easy to reset (push - counting - push - reset).
 Physical turn off / on switch to not deal with the sensors and to not wait for them to turn off.
 
+If some firmware is missing - please contact me. There are a lot of revisions of boards, I may not upload everything by default.
+
+HOW TO NAVIGATE
+(first V - board version; Then - Firmware version for that board).
+
+V2.8 firmware v2.32 
+- Flowrate and Ratio in Extra mode
+
 V2.7 firmware v2.3
 - Scroll up when holding scroll in menu
 - Entering menu without taring
